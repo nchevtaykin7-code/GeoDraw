@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="GeoDraw.Android/GeoDraw.Android.csproj" Id="caeee680-4303-4d6d-b8a2-f566a1474820" />
-  <Project Path="GeoDraw.Core/GeoDraw.Core.csproj" />
-  <Project Path="GeoDraw.Windows/GeoDraw.Windows.csproj" />
-</Solution>
