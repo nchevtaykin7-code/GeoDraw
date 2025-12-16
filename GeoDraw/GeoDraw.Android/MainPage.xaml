@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:GeoDraw.Android"
+             x:Class="GeoDraw.Android.MainPage">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- Toolbar -->
+        <HorizontalStackLayout Grid.Row="0" Padding="10" Spacing="10" BackgroundColor="#333333">
+            <Button Text="Line" Clicked="OnLineClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Rect" Clicked="OnRectangleClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Circle" Clicked="OnCircleClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Group" Clicked="OnGroupClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Ungroup" Clicked="OnUngroupClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Save" Clicked="OnSaveClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Load" Clicked="OnLoadClicked" BackgroundColor="#555555" TextColor="White" />
+            <Button Text="Clear" Clicked="OnClearClicked" BackgroundColor="#555555" TextColor="White" />
+        </HorizontalStackLayout>
+
+        <!-- Canvas -->
+        <local:DrawingCanvas x:Name="canvas" Grid.Row="1" BackgroundColor="White" />
+
+    </Grid>
+
+</ContentPage>
